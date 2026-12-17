@@ -2,10 +2,10 @@
 
 Play Flappy Bird with your hand. A Raspberry Pi Pico reads an HC-SR04 ultrasonic sensor and sends the hand distance to a Python game over USB serial. The further your hand, the higher the bird.
 
-![Gameplay](images/gameplay.png)
+<img width="595" height="847" alt="image" src="https://github.com/user-attachments/assets/636712cc-96cd-41a0-8e4e-9b4c65f817c4" />
 
-## Demo
-![Demo](images/demo.gif)
+
+
 
 ## How it works
 ```
