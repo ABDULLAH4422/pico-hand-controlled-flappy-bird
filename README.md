@@ -34,7 +34,8 @@ Hand ─► HC-SR04 ─► Raspberry Pi Pico ──USB serial──► Python (p
 
 **Voltage divider:** Echo outputs 5V but the Pico GPIO is 3.3V only, so Echo goes through two resistors in series to GND, and GP2 connects to the middle point.
 
-![Circuit](images/circuit.jpg)
+![Circuit](<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/53435d46-9ae6-49c9-9587-3f703ceaf18e" />
+)
 
 ## Setup
 
