@@ -11,13 +11,13 @@ from collections import deque
 # ---------------- Settings ----------------
 PORT = "COM9"            # your Pico port
 BAUD = 115200
-NEAR, FAR = 6, 36        # hand range in cm (smaller range = more sensitive)
-SMOOTH = 0.22            # how quickly the bird follows (higher = quicker)
-MAX_MOVE = 16            # max pixels per frame
-FILTER_N = 5             # median filter size (kills sudden spikes)
-DIST_EMA = 0.4           # smoothing of the distance (lower = smoother)
+NEAR, FAR = 6, 23        # hand range in cm (smaller range = more sensitive)
+SMOOTH = 0.42            # how quickly the bird follows (higher = quicker)
+MAX_MOVE = 8            # max pixels per frame
+FILTER_N = 20             # median filter size (kills sudden spikes)
+DIST_EMA = 0.3           # smoothing of the distance (lower = smoother)
 
-W, H = 480, 640
+W, H = 800, 640
 GROUND_H = 80
 PH = H - GROUND_H        # height of the play area
 FPS = 60
